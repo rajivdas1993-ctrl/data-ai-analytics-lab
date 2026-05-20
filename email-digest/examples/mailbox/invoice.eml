@@ -1,0 +1,29 @@
+From: billing@northwind.example
+To: operations@example.com
+Subject: Invoice INV-2026-0511 for May services
+Date: Mon, 11 May 2026 09:15:00 +0530
+Message-ID: <invoice-2026-0511@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="invoice-boundary"
+
+--invoice-boundary
+Content-Type: text/plain; charset="utf-8"
+
+Hello team,
+
+Please find the invoice for May platform services.
+
+Invoice Number: INV-2026-0511
+Amount Due: 1240.50
+PO Number: PO-7788
+
+Regards,
+Northwind Billing
+
+--invoice-boundary
+Content-Type: text/plain; name="invoice_INV-2026-0511.txt"
+Content-Disposition: attachment; filename="invoice_INV-2026-0511.txt"
+Content-Transfer-Encoding: base64
+
+SW52b2ljZSBOVi0yMDI2LTA1MTEKQW1vdW50IER1ZTogMTI0MC41MAo=
+--invoice-boundary--

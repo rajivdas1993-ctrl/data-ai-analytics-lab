@@ -1,0 +1,4 @@
+Invoice for May platform services
+Invoice Number: INV-2026-0511
+Vendor: Northwind Data Services
+Amount Due: 1240.50

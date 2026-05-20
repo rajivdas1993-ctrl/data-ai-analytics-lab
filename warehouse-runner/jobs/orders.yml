@@ -1,0 +1,5 @@
+name: orders_daily_load
+stage: RAW_ORDERS_STAGE
+target_table: RAW.ORDERS
+file_pattern: .*orders_.*[.]csv
+warehouse: LOADING_WH

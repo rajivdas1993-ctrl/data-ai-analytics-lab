@@ -1,0 +1,47 @@
+Executive Summary
+Acme Manufacturing is a mid-market industrial components supplier. Key findings include stable revenue, customer concentration risk, and several open compliance items.
+The transaction overview notes a proposed acquisition of 80 percent of outstanding shares.
+
+---PAGE---
+
+Corporate Overview
+Acme has three wholly owned subsidiaries and a five-member board. Ownership records show two founders, one family trust, and an employee option pool.
+Governance documentation includes board minutes, capitalization tables, and shareholder consents.
+
+---PAGE---
+
+Financial Review
+Revenue increased from 42.1 million to 49.8 million over three years. EBITDA margin improved to 14.5 percent.
+Debt includes a revolving credit facility and equipment financing. Working capital has been seasonal, with inventory peaks in Q3.
+
+---PAGE---
+
+Legal and Regulatory
+Material agreements include customer master supply contracts and vendor agreements.
+Litigation review identified one employment claim and no material regulatory enforcement action.
+Compliance records are incomplete for two facility licenses.
+
+---PAGE---
+
+Tax
+Federal and state returns were filed on time. Sales tax exposure may exist for marketplace sales in two states.
+Transfer pricing is not applicable because the subsidiaries operate domestically.
+
+---PAGE---
+
+Commercial and Customers
+The top five customers represent 48 percent of sales. Pricing is reviewed annually.
+Pipeline data indicates growth in aerospace and medical device customers, while competition is increasing in commodity product lines.
+
+---PAGE---
+
+Technology and Intellectual Property
+Systems include an ERP platform, a warehouse scanner application, and cloud backups.
+Cyber security controls include MFA for office staff but not all plant users.
+Intellectual property includes two trademarks and manufacturing process trade secrets. No patents were identified.
+
+---PAGE---
+
+Risks and Open Issues
+Red flag items include customer concentration, incomplete compliance documentation, sales tax exposure, and uneven cyber controls.
+Management should provide updated facility licenses, customer renewal detail, and remediation plans before signing.

@@ -1,0 +1,9 @@
+checks:
+  - type: freshness
+    table: MART.FACT_ORDERS
+    timestamp_col: loaded_at
+    max_hours: 26
+  - type: null_rate
+    table: MART.DIM_CUSTOMER
+    column: customer_id
+    max_rate: 0.0

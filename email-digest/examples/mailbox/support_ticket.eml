@@ -1,0 +1,13 @@
+From: customer@example.com
+To: support@example.com
+Subject: Ticket CASE-1044 - login not working
+Date: Mon, 11 May 2026 10:05:00 +0530
+Message-ID: <case-1044@example.com>
+Content-Type: text/plain; charset="utf-8"
+
+Hi support,
+
+Ticket: CASE-1044
+The app login is not working after the latest password reset. It fails with an error.
+
+Thanks.

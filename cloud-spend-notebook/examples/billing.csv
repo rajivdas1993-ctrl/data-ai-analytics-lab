@@ -1,0 +1,4 @@
+date,provider,team,service,cost
+2026-05-01,AWS,data-platform,S3,42.18
+2026-05-01,AWS,data-platform,Glue,71.20
+2026-05-02,Azure,analytics,Synapse,130.44

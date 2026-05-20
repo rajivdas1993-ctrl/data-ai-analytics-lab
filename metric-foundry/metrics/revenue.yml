@@ -1,0 +1,12 @@
+view_name: BI.VW_REVENUE_DAILY
+source: MART.FACT_ORDERS
+grain:
+  - order_date
+  - region
+metrics:
+  - name: revenue
+    expression: sum(net_amount)
+  - name: orders
+    expression: count(distinct order_id)
+  - name: average_order_value
+    expression: sum(net_amount) / nullif(count(distinct order_id), 0)
